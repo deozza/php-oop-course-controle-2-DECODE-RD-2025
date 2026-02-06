@@ -1,7 +1,7 @@
 {
-  "host": "php-framework-mysql",
+  "host": "php-oop-exercice-db",
   "user": "root",
   "password": "password",
-  "database": "test",
+  "database": "blog",
   "port": 3306
 }

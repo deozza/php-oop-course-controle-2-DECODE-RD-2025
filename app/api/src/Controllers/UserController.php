@@ -10,6 +10,6 @@ class UserController extends AbstractController{
 
     public function process(Request $request): Response
     {
-        // TODO: Implement process() method.
+        return new Response();
     }
 }

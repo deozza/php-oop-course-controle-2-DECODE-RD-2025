@@ -18,17 +18,22 @@ class User extends AbstractEntity
     public int $id;
 
     #[Column(type: 'varchar', size: 255)]
-    public string $userName;
+    public string $name;
 
     #[Column(type: 'varchar', size: 255)]
     public string $email;
 
-    #[Column(type: 'int')]
-    public \DateTime $createDate;
+    #[Column(type: 'varchar', size: 255)]
+    public string $password;
 
-    #[OneToMany(class: Blog::class, property: 'id')]
+    #[Column(type: 'int')]
+    public \DateTime $created_at;
+
+    #[OneToMany(class: Post::class, property: 'id')]
     public array $blogs;
 
+    #[OneToMany(class: Comments::class, property: 'id')]
+    public array $comments;
 
 
     public function getId(): int|string

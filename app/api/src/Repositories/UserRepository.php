@@ -2,7 +2,10 @@
 
 namespace App\Repositories;
 
-class UserRepository
+use App\Entities\User;
+use App\src\Lib\Repositories\AbstractRepository;
+
+class UserRepository extends AbstractRepository
 {
 
 }

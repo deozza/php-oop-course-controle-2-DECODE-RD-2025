@@ -18,6 +18,19 @@ class Comments extends AbstractEntity
     #[Column(type: 'int')]
     public int $id;
 
+    #[Column(type: 'text')]
+    public string $content;
+
+    #[Column(type: 'int')]
+    public \DateTime $created_at;
+
+    #[Column(type: 'int')]
+    #[ManyToOne(class: User::class, property: 'id')]
+    public int $user_id;
+
+    #[Column(type: 'int')]
+    #[ManyToOne(class: Post::class, property: 'id')]
+    public int $post_id;
 
     public function getId(): int|string
     {
