@@ -23,8 +23,12 @@ class User extends AbstractEntity
     #[Column(type: 'varchar', size: 255)]
     public string $email;
 
-    #[OneToMany(class: Album::class, property: 'id')]
-    public array $albums;
+    #[Column(type: 'int')]
+    public \DateTime $createDate;
+
+    #[OneToMany(class: Blog::class, property: 'id')]
+    public array $blogs;
+
 
 
     public function getId(): int|string
