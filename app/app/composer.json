@@ -1,0 +1,13 @@
+{
+  "name": "root/html",
+  "type": "project",
+  "require-dev": {
+    "fakerphp/faker": "^1.24"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {}
+}

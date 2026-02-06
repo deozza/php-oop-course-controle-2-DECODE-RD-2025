@@ -1,0 +1,7 @@
+{
+  "host": "php-framework-mysql",
+  "user": "root",
+  "password": "password",
+  "database": "blog",
+  "port": 3306
+}
