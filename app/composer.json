@@ -6,7 +6,8 @@
     },
     "autoload": {
         "psr-4": {
-            "Root\\Html\\": "src/"
+            "Root\\Html\\": "src/",
+            "App\\": "api/src/"
         }
     },
     "require": {}

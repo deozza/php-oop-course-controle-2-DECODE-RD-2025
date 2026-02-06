@@ -1,9 +1,8 @@
-RewriteEngine on
+RewriteEngine On
 
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 
-RewriteRule ^api(/.*)?$ /api/index.php [QSA,L]
-RewriteRule !\.(css|js|icon|zip|rar|png|jpg|gif|pdf|json)$ ./src/index.php [L,QSA,NC]
-RewriteRule ^$ ./src/index.php [L,QSA,NC]
-
+#RewriteRule !\.(css|js|icon|zip|rar|png|jpg|gif|pdf|json)$ ./src/index.php [L,QSA,NC]
+#RewriteRule ^$ index.php [L,QSA, NC]
+RewriteRule ^ index.php [L,QSA]
