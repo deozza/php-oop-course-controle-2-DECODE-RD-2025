@@ -3,3 +3,4 @@
 /mysql/*
 !/mysql/.gitkeep
 /app/vendor/*
+.idea/
